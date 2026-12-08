@@ -1,0 +1,42 @@
+name,type,focus,city,country,website,lat,lon,note
+KUKA,Company,Industrial robots,Augsburg,Germany,https://www.kuka.com,48.3895,10.8786
+Festo,Company,Automation & pneumatics,Esslingen,Germany,https://www.festo.com,48.7406,9.3108
+SCHUNK,Company,Grippers & components,Lauffen am Neckar,Germany,https://schunk.com,49.0745,9.1494
+igus,Company,Motion plastics & low-cost robotics,Cologne,Germany,https://www.igus.eu,50.9375,6.9603
+Bosch Rexroth,Company,Drives & automation,Lohr am Main,Germany,https://www.boschrexroth.com,49.9989,9.5735
+Dürr,Company,Painting & assembly robots,Bietigheim-Bissingen,Germany,https://www.durr.com,48.9481,9.1316
+Pilz,Company,Safety & automation,Ostfildern,Germany,https://www.pilz.com,48.7222,9.2625
+Siemens Digital Industries,Company,Automation & PLM software,Nuremberg,Germany,https://www.siemens.com,49.4521,11.0767
+Stäubli Robotics,Company,Industrial robots,Bayreuth,Germany,https://www.staubli.com,49.9456,11.5713
+ABB Robotics (Germany),Company,Industrial robots,Friedberg (Hesse),Germany,https://new.abb.com/products/robotics,50.3350,8.7550
+Universal Robots,Company,Cobots,Odense,Denmark,https://www.universal-robots.com,55.4038,10.4024
+Franka Robotics,Startup,Cobots & research robots,Munich,Germany,https://franka.de,48.1374,11.5755
+Agile Robots,Startup,AI-based robot systems,Munich,Germany,https://www.agile-robots.com,48.1420,11.5600
+RobCo,Startup,Modular robots,Munich,Germany,https://www.rob.co,48.1330,11.5900
+Magazino,Startup,Logistics robots,Munich,Germany,https://www.magazino.eu,48.1450,11.5480
+Roboception,Startup,3D robot vision,Munich,Germany,https://roboception.com,48.1300,11.5650
+Fernride,Startup,Autonomous logistics vehicles,Munich,Germany,https://www.fernride.com,48.1400,11.5850
+NEURA Robotics,Startup,Cognitive & humanoid robots,Metzingen,Germany,https://neura-robotics.com,48.5367,9.2858
+Sereact,Startup,AI software for robots,Stuttgart,Germany,https://sereact.ai,48.7758,9.1829
+Wandelbots,Startup,Robot programming software,Dresden,Germany,https://www.wandelbots.com,51.0504,13.7373
+Micropsi Industries,Startup,AI robot control,Berlin,Germany,https://www.micropsi-industries.com,52.5200,13.4050
+Synapticon,Startup,Robot drives & motion control,Schönaich,Germany,https://www.synapticon.com,48.6586,9.0636
+Wingcopter,Startup,Delivery drones,Weiterstadt,Germany,https://wingcopter.com,49.9036,8.5880
+Quantum Systems,Startup,Drones (eVTOL),Gilching,Germany,https://quantum-systems.com,48.1087,11.2937
+ANYbotics,Startup,Legged inspection robots,Zurich,Switzerland,https://www.anybotics.com,47.3769,8.5417
+Exotec,Startup,Warehouse robots,Croix,France,https://www.exotec.com,50.6780,3.1500
+Fraunhofer IPA,Research,Manufacturing & service robotics,Stuttgart,Germany,https://www.ipa.fraunhofer.de,48.7400,9.0970
+DLR Institute of Robotics and Mechatronics,Research,Space & humanoid robotics,Oberpfaffenhofen,Germany,https://www.dlr.de,48.0842,11.2800
+DFKI Robotics Innovation Center,Research,Underwater/space/legged robotics,Bremen,Germany,https://www.dfki.de,53.1080,8.8530
+Brainlab,Company,Surgical / medical robotics,Munich,Germany,https://www.brainlab.com,48.1336,11.689,Surgical navigation and robotic arm (Cirq)
+KARL STORZ,Company,Surgical / medical robotics,Tuttlingen,Germany,https://www.karlstorz.com,47.9846,8.8177,Endoscopy; acquired Asensus Surgical in 2024
+AKTORmed,Company,Surgical / medical robotics,Barbing (Regensburg),Germany,https://www.aktormed.info,49.0,12.204,Robotic camera and endoscope holders
+Distalmotion,Startup,Surgical / medical robotics,Epalinges (Lausanne),Switzerland,https://www.distalmotion.com,46.548,6.669,Dexter surgical robot
+Moon Surgical,Startup,Surgical / medical robotics,Paris,France,https://www.moonsurgical.com,48.8566,2.3522,Maestro robotic system for laparoscopy
+Quantum Surgical,Startup,Surgical / medical robotics,Montpellier,France,https://www.quantumsurgical.com,43.6108,3.8767,Epione robot for cancer treatment
+Microsure,Startup,Surgical / medical robotics,Eindhoven,Netherlands,https://microsure.nl,51.4416,5.4697,MUSA robot for microsurgery
+Preceyes,Startup,Surgical / medical robotics,Eindhoven,Netherlands,https://www.preceyes.nl,51.45,5.48,Robot for eye surgery
+CMR Surgical,Startup,Surgical / medical robotics,Cambridge,United Kingdom,https://cmrsurgical.com,52.2053,0.1218,Versius surgical robot
+MIRMI – Munich Institute of Robotics and Machine Intelligence (TUM),Research,Surgical / medical robotics,Munich,Germany,https://www.mirmi.tum.de,48.1765,11.556,Robotics research incl. medical and assistive robots
+Institute for Robotics and Cognitive Systems (Univ. Lübeck),Research,Surgical / medical robotics,Lübeck,Germany,https://www.rob.uni-luebeck.de,53.836,10.706,Medical robotics research
+Institute of Mechatronic Systems (Leibniz Univ. Hannover),Research,Surgical / medical robotics,Hannover,Germany,https://www.imes.uni-hannover.de,52.3822,9.719,Surgical and continuum robots research

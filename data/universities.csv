@@ -1,0 +1,30 @@
+name,city,country,type,programme,language,website,lat,lon
+Technical University of Munich (TUM),Munich,Germany,University,"M.Sc. Robotics, Cognition, Intelligence",English,https://www.tum.de,48.1497,11.5679
+Karlsruhe Institute of Technology (KIT),Karlsruhe,Germany,University,M.Sc. Mechanical Engineering / Mechatronics and Information Technology,German / English,https://www.kit.edu,49.0094,8.4122
+RWTH Aachen University,Aachen,Germany,University,M.Sc. Robotic Systems Engineering,English,https://www.rwth-aachen.de,50.7779,6.0778
+TU Dresden,Dresden,Germany,University,M.Sc. Mechanical Engineering,German,https://tu-dresden.de,51.0285,13.7266
+TU Berlin,Berlin,Germany,University,M.Sc. Mechanical Engineering,German,https://www.tu.berlin,52.5125,13.3269
+University of Stuttgart,Stuttgart,Germany,University,M.Sc. Engineering Cybernetics,German / English,https://www.uni-stuttgart.de,48.7451,9.1063
+TU Darmstadt,Darmstadt,Germany,University,M.Sc. Mechatronics,German,https://www.tu-darmstadt.de,49.8773,8.6545
+University of Bremen,Bremen,Germany,University,M.Sc. Systems Engineering,English,https://www.uni-bremen.de,53.1069,8.8524
+FAU Erlangen-Nürnberg,Erlangen,Germany,University,M.Sc. Mechatronics,German,https://www.fau.de,49.5733,11.0294
+TU Chemnitz,Chemnitz,Germany,University,M.Sc. Automotive Software Engineering,English,https://www.tu-chemnitz.de,50.8137,12.9293
+Hamburg University of Technology (TUHH),Hamburg,Germany,University,M.Sc. Mechatronics,English,https://www.tuhh.de,53.4614,9.9696
+University of Siegen,Siegen,Germany,University,M.Sc. Mechatronics,English,https://www.uni-siegen.de,50.9067,8.0275
+TU Ilmenau,Ilmenau,Germany,University,M.Sc. Mechatronics,German,https://www.tu-ilmenau.de,50.6833,10.9333
+University of Freiburg,Freiburg,Germany,University,M.Sc. Embedded Systems Engineering,English,https://uni-freiburg.de,48.0124,7.8355
+RPTU Kaiserslautern-Landau,Kaiserslautern,Germany,University,M.Sc. Commercial Vehicle Technology,English,https://rptu.de,49.4243,7.7531
+University of Duisburg-Essen,Duisburg,Germany,University,M.Sc. Mechanical Engineering (ISE),English,https://www.uni-due.de,51.4290,6.7980
+TU Braunschweig,Braunschweig,Germany,University,M.Sc. Mechanical Engineering,German,https://www.tu-braunschweig.de,52.2730,10.5296
+Deggendorf Institute of Technology (THD),Deggendorf,Germany,University of Applied Sciences,M.Eng. Mechatronic and Cyber-Physical Systems,English,https://www.th-deg.de,48.8304,12.9553
+Ravensburg-Weingarten University (RWU),Weingarten,Germany,University of Applied Sciences,M.Eng. Mechatronics,English,https://www.rwu.de,47.8221,9.6327
+Rhine-Waal University of Applied Sciences,Kleve,Germany,University of Applied Sciences,M.Sc. Mechatronic Systems Engineering,English,https://www.hochschule-rhein-waal.de,51.7880,6.1380
+Bonn-Rhein-Sieg University of Applied Sciences,Sankt Augustin,Germany,University of Applied Sciences,M.Sc. Autonomous Systems,English,https://www.h-brs.de,50.7800,7.1830
+Schmalkalden University of Applied Sciences,Schmalkalden,Germany,University of Applied Sciences,M.Eng. Mechatronics and Robotics,English,https://www.hs-schmalkalden.de,50.7230,10.4500
+ETH Zurich,Zurich,Switzerland,University,"M.Sc. Robotics, Systems and Control",English,https://ethz.ch,47.3763,8.5480
+EPFL,Lausanne,Switzerland,University,M.Sc. Robotics,English,https://www.epfl.ch,46.5191,6.5668
+TU Delft,Delft,Netherlands,University,M.Sc. Robotics,English,https://www.tudelft.nl,51.9990,4.3730
+Technical University of Denmark (DTU),Kongens Lyngby,Denmark,University,M.Sc. Autonomous Systems,English,https://www.dtu.dk,55.7856,12.5214
+TU Wien,Vienna,Austria,University,M.Sc. Mechanical Engineering,German / English,https://www.tuwien.at,48.1990,16.3700
+Otto von Guericke University Magdeburg,Magdeburg,Germany,University,M.Sc. Medical Systems Engineering,English,https://www.ovgu.de,52.139,11.645
+University of Lübeck,Lübeck,Germany,University,M.Sc. Medical Engineering Science,German,https://www.uni-luebeck.de,53.8341,10.704

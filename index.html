@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ===== PAGE TITLE (shown in the browser tab) ===== -->
+  <title>Germany Robotics Map</title>
+  <meta name="description" content="Robotics universities, startups and companies in Germany and Europe, with mechanical engineering jobs and software trends.">
+  <meta name="theme-color" content="#44403c">
+
+  <!-- Map library (Leaflet) + marker grouping -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved light/dark choice before the page draws (prevents a flash)
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t;
+      else if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <!-- ===== TOP BAR ===== -->
+  <header class="topbar">
+    <a href="#map-section" class="brand">🤖 <span>Germany Robotics Map</span></a>
+    <nav class="nav">
+      <a href="#map-section">Map</a>
+      <a href="#programmes-section">Programmes</a>
+      <a href="#mech-section">Mechanical</a>
+      <a href="#jobs-section">Jobs</a>
+      <a href="#about-section">Sources</a>
+    </nav>
+    <button id="theme-toggle" class="icon-btn" aria-label="Switch light / dark mode" title="Light / dark mode">🌙</button>
+  </header>
+
+  <main>
+    <!-- ===== SECTION 1: MAP ===== -->
+    <section id="map-section" class="section">
+      <div class="section-head">
+        <h1>Robotics in Germany &amp; Europe</h1>
+        <p class="muted">Universities, startups, companies and research institutes. Tap a pin for details.</p>
+      </div>
+
+      <div class="map-layout">
+        <aside id="filters" class="panel filters">
+          <div class="filters-head">
+            <h2>Filters</h2>
+            <button id="filters-close" class="icon-btn mobile-only" aria-label="Close filters">✕</button>
+          </div>
+
+          <label class="field">
+            <span>Search</span>
+            <input id="search" type="search" placeholder="e.g. Munich, KUKA, TUM">
+          </label>
+          <ul id="search-results" class="search-results"></ul>
+
+          <fieldset class="field">
+            <legend>Show on map</legend>
+            <label class="check"><input type="checkbox" data-layer="University" checked><span class="dot dot-uni"></span> Universities <b id="count-University"></b></label>
+            <label class="check"><input type="checkbox" data-layer="Startup" checked><span class="dot dot-startup"></span> Startups <b id="count-Startup"></b></label>
+            <label class="check"><input type="checkbox" data-layer="Company" checked><span class="dot dot-company"></span> Companies <b id="count-Company"></b></label>
+            <label class="check"><input type="checkbox" data-layer="Research" checked><span class="dot dot-research"></span> Research institutes <b id="count-Research"></b></label>
+            <label class="check"><input type="checkbox" data-layer="Job"><span class="dot dot-job"></span> Jobs (last 8 weeks) <b id="count-Job"></b></label>
+          </fieldset>
+
+          <label class="field">
+            <span>Country</span>
+            <select id="country-filter"><option value="">All countries</option></select>
+          </label>
+
+          <label class="field">
+            <span>Robotics focus</span>
+            <select id="focus-filter"><option value="">All areas</option></select>
+          </label>
+
+          <button id="reset-view" class="btn">Reset map view</button>
+        </aside>
+
+        <div class="map-wrap">
+          <div id="map" aria-label="Map of robotics organisations"></div>
+          <button id="filters-open" class="btn btn-float mobile-only">☰ Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 2: MASTER'S PROGRAMMES ===== -->
+    <!-- The list comes from data/universities.csv -->
+    <section id="programmes-section" class="section">
+      <div class="section-head">
+        <h2>Master's programmes</h2>
+        <p class="muted">Robotics, mechatronics, mechanical and medical engineering programmes. Tap a column name to sort.</p>
+      </div>
+
+      <div class="prog-filters">
+        <input id="prog-search" type="search" placeholder="Search university, programme or city">
+        <select id="prog-country"><option value="">All countries</option></select>
+        <select id="prog-type"><option value="">All university types</option></select>
+        <label class="check"><input id="prog-english" type="checkbox"> English-taught only</label>
+      </div>
+      <p id="prog-count" class="muted small"></p>
+
+      <div class="table-wrap">
+        <table class="prog-table">
+          <thead>
+            <tr>
+              <th data-sort="name">University</th>
+              <th data-sort="programme">Programme</th>
+              <th data-sort="language">Language</th>
+              <th data-sort="city">City</th>
+              <th data-sort="country">Country</th>
+              <th data-sort="type">Type</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="prog-body"></tbody>
+        </table>
+      </div>
+      <p class="muted small">Always confirm deadlines, fees and entry requirements on the university website or the <a href="https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/" target="_blank" rel="noopener">DAAD database</a>.</p>
+    </section>
+
+    <!-- ===== SECTION 3: MECHANICAL ENGINEERS ===== -->
+    <section id="mech-section" class="section">
+      <div class="section-head">
+        <h2>For Mechanical Engineers</h2>
+        <p class="muted">Job roles you can aim for, and the software German employers ask for most.</p>
+      </div>
+
+      <h3>Job roles</h3>
+      <p class="muted small">Tap a role to see its current jobs below.</p>
+      <div id="role-cards" class="cards"></div>
+
+      <div class="panel chart-panel">
+        <div class="chart-head">
+          <div>
+            <h3>Software ranking</h3>
+            <p class="muted small">Number of current job ads in Germany that match each software (Federal Employment Agency). Updated every year. Tap a bar to see those jobs.</p>
+          </div>
+          <label class="field inline">
+            <span>Year</span>
+            <select id="year-select"></select>
+          </label>
+        </div>
+        <div class="chart-box"><canvas id="software-chart"></canvas></div>
+        <p id="chart-empty" class="empty hidden">No software data yet. On your computer run <code>npm run update-software</code> (see README).</p>
+      </div>
+    </section>
+
+    <!-- ===== SECTION 4: JOBS ===== -->
+    <section id="jobs-section" class="section">
+      <div class="section-head">
+        <h2>New jobs</h2>
+        <p class="muted">Mechanical &amp; robotics jobs in Germany, updated every week. <span id="jobs-updated"></span></p>
+      </div>
+
+      <div class="job-filters">
+        <input id="job-search" type="search" placeholder="Search title, company or city">
+        <select id="role-filter"><option value="">All roles</option></select>
+        <label class="check"><input id="new-only" type="checkbox"> New this week only</label>
+        <label class="check"><input id="map-only" type="checkbox"> Companies on my map only</label>
+      </div>
+      <p id="jobs-count" class="muted small"></p>
+      <div id="job-list" class="job-list"></div>
+      <button id="more-jobs" class="btn hidden">Show more</button>
+      <p id="jobs-empty" class="empty hidden">No jobs yet. On your computer run <code>npm run update-jobs</code>, or wait for the weekly automatic update.</p>
+    </section>
+
+    <!-- ===== SECTION 5: SOURCES ===== -->
+    <section id="about-section" class="section">
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.arbeitsagentur.de/jobsuche/" target="_blank" rel="noopener">Bundesagentur für Arbeit – Jobsuche</a> (jobs &amp; software counts, via the <a href="https://github.com/bundesAPI/jobsuche-api" target="_blank" rel="noopener">bundesAPI</a> documentation)</li>
+        <li><a href="https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/" target="_blank" rel="noopener">DAAD – International Programmes</a> and <a href="https://www.hochschulkompass.de" target="_blank" rel="noopener">Hochschulkompass (HRK)</a> (universities)</li>
+        <li><a href="https://rua.vdma.org" target="_blank" rel="noopener">VDMA Robotics + Automation</a>, <a href="https://ifr.org" target="_blank" rel="noopener">IFR</a>, <a href="https://www.eu-robotics.net" target="_blank" rel="noopener">euRobotics</a>, <a href="https://www.gtai.de" target="_blank" rel="noopener">GTAI</a> and official company websites (companies)</li>
+        <li>Map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</li>
+      </ul>
+      <p class="muted small">Programme names and locations are a starting point. Always confirm details on the university's own website before applying. Map pins show the city, not the exact building.</p>
+      <p class="muted small">Last updated – jobs: <span id="meta-jobs">–</span>, software: <span id="meta-software">–</span></p>
+    </section>
+  </main>
+
+  <footer class="footer muted small">Built by Akshay Veeranki · Data is refreshed automatically by GitHub Actions</footer>
+
+  <!-- Libraries: map, marker grouping, charts -->
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <!-- Our own code -->
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+role,keywords,description,typical_software
+Medical / Surgical Robotics Engineer,medizintechnik|medical|surgical|chirurg|medizin,Designs robots and devices used in operating rooms and hospitals (under strict medical regulations).,SolidWorks|Creo|MATLAB|Python|LabVIEW
+Design Engineer (Konstrukteur),konstrukt|design engineer|cad|mechanical design,"Designs parts, assemblies and drawings for machines and robots.",SolidWorks|CATIA|Siemens NX|Creo|Inventor
+Simulation / CAE Engineer,simulation|berechnung|cae|fem|cfd|fea,"Checks strength, heat and flow with FEM/CFD before anything is built.",ANSYS|Abaqus|COMSOL|STAR-CCM+|MATLAB
+Robotics Engineer,robot|robotik|robotics,"Builds and integrates robot arms, grippers and mobile robots.",ROS|Python|MATLAB|SolidWorks
+Mechatronics Engineer,mechatron,"Combines mechanics, electronics and control into one system.",MATLAB|Simulink|TwinCAT|EPLAN
+Automation / Controls Engineer,automatisier|automation|sps|plc|steuerung|control,"Programs PLCs and control systems for production lines.",TIA Portal|TwinCAT|CODESYS|EPLAN
+Manufacturing / Production Engineer,fertigung|produktion|manufactur|production|industrial engineer,Plans and improves how products are made in the factory.,SAP|Siemens NX CAM|Minitab|Excel
+Test & Validation Engineer,test|validier|validation|prüf|erprobung,Tests prototypes and proves they meet requirements.,LabVIEW|MATLAB|dSPACE
+R&D / Development Engineer,entwicklung|development|r&d|research,Develops new products from idea to prototype.,SolidWorks|MATLAB|Teamcenter|Windchill

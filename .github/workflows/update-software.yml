@@ -1,0 +1,28 @@
+# Runs once a year (1 January) and updates the software ranking chart.
+# You can also start it by hand: GitHub → Actions → "Yearly software ranking" → Run workflow
+name: Yearly software ranking
+
+on:
+  schedule:
+    - cron: '0 3 1 1 *'    # 1 January at 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/update-software.js
+      - name: Save the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "Yearly software ranking"
+          git push

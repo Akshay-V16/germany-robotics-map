@@ -1,0 +1,21 @@
+software,category,search_term
+SolidWorks,CAD,SolidWorks
+CATIA,CAD,CATIA
+Siemens NX,CAD,Siemens NX
+Creo,CAD,Creo
+Autodesk Inventor,CAD,Inventor
+AutoCAD,CAD,AutoCAD
+ANSYS,Simulation,ANSYS
+Abaqus,Simulation,Abaqus
+COMSOL,Simulation,COMSOL
+MATLAB,Programming & control,MATLAB
+Simulink,Programming & control,Simulink
+Python,Programming & control,Python
+ROS,Robotics,ROS
+TIA Portal,Automation,TIA Portal
+TwinCAT,Automation,TwinCAT
+EPLAN,Automation,EPLAN
+LabVIEW,Testing,LabVIEW
+SAP,Business / PLM,SAP
+Teamcenter,Business / PLM,Teamcenter
+Windchill,Business / PLM,Windchill

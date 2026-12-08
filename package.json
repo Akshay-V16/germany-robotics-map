@@ -1,0 +1,16 @@
+{
+  "name": "germany-robotics-map",
+  "version": "1.0.0",
+  "description": "Map of robotics universities, startups and companies in Germany and Europe, with mechanical engineering jobs and software trends.",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "update-jobs": "node scripts/update-jobs.js",
+    "update-software": "node scripts/update-software.js",
+    "check-data": "node scripts/check-data.js",
+    "test-api": "node scripts/test-api.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
